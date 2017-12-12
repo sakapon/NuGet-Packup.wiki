@@ -1,7 +1,7 @@
 ## NuGet Packup
 NuGet Packup is a tool to create a NuGet package for the project, with getting values from AssemblyInfo.
 
-[NuGet Packup](http://nuget.org/packages/Keiho.Tools.NuGetPackup/) は、アセンブリの情報 (主に AssemblyInfo.cs) から必要な値を取得して、  
+[NuGet Packup](https://www.nuget.org/packages/Keiho.Tools.NuGetPackup/) は、アセンブリの情報 (主に AssemblyInfo.cs) から必要な値を取得して、  
 NuGet パッケージを作成するためのツールです。
 
 ### インストール方法
