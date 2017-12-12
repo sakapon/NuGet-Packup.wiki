@@ -26,7 +26,8 @@ NuGet パッケージを作成するために必要なパラメーターを表�
 AssemblyInfo.cs に最初から記述されている AssemblyFileVersion 属性などのほかにも、  
 AssemblyMetadata 属性を利用して値を指定しておきます。
 
-|| プレースホルダー || 値の取得先 ||
+| プレースホルダー | 値の取得先 |
+----|----
 | **$id$** | プロジェクトのプロパティのアセンブリ名 |
 | **$version$** | AssemblyFileVersion 属性 |
 | $title$ | AssemblyTitle 属性 |
