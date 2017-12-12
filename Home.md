@@ -38,7 +38,7 @@ AssemblyMetadata 属性を利用して値を指定しておきます。
 | $tags$ | AssemblyMetadata 属性、キー Tags |
 | $releaseNotes$ | AssemblyMetadata 属性、キー ReleaseNotes |
 
-![](NuGet Packup_NuGetPackup-assembly.png)
+![](https://github.com/sakapon/NuGet-Packup/blob/master/Images/NuGetPackup-assembly.png)
 
 必要であれば、[.nuspec ファイルの仕様](http://docs.nuget.org/docs/reference/nuspec-reference)に従って Package.nuspec.xml を編集します。  
 例えば、
@@ -49,7 +49,7 @@ AssemblyMetadata 属性を利用して値を指定しておきます。
 などがよく使われると思います。  
 既定では、bin\Release にあるファイルをライブラリとして追加します。
 
-![](NuGet Packup_NuGetPackup-nuspec.png)
+![](https://github.com/sakapon/NuGet-Packup/blob/master/Images/NuGetPackup-nuspec.png)
 
 ### 実行方法
 NuGetPackup.exe を実行すれば、NuGet パッケージが作成されます。  
