@@ -8,7 +8,7 @@ NuGet パッケージを作成するためのツールです。
 Visual Studio でプロジェクトを右クリックして [Nuget パッケージの管理] から NuGet Packup を検索するか、  
 またはパッケージ マネージャー コンソールで
 ```
-    Install-Package Keiho.Tools.NuGetPackup
+Install-Package Keiho.Tools.NuGetPackup
 ```
 を実行すればインストールできます。
 
